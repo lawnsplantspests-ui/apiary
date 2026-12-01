@@ -103,9 +103,9 @@ ol.steps li strong{color:var(--bark);font-weight:600}
 /* light cards sitting on a dark band keep normal card text */
 .band .card p{color:var(--stone)}
 
-.ctastrip{background:linear-gradient(100deg,var(--amber),var(--honey-deep));color:#fff;border-radius:22px;padding:46px 40px;text-align:center;margin:10px 0}
+.ctastrip{background:linear-gradient(100deg,var(--honey-deep),#7A480D);color:#fff;border-radius:22px;padding:46px 40px;text-align:center;margin:10px 0}
 .ctastrip h2{color:#fff;font-size:clamp(1.6rem,3.4vw,2.3rem)}
-.ctastrip p{color:#fbeccd;margin:12px auto 24px;max-width:52ch}
+.ctastrip p{color:#fff8e8;margin:12px auto 24px;max-width:52ch}
 .ctastrip .btn{background:#fff;color:var(--bark)}.ctastrip .btn:hover{background:var(--cream)}
 
 footer.site{background:var(--bark);color:#cdbfa4;padding:54px 0 30px;margin-top:20px}
@@ -197,3 +197,11 @@ footer.site h4{color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:up
 main:focus{outline:none}
 /* headings sitting directly on a dark band were dark on dark */
 .band .wrap > h3{color:var(--cream)}
+
+/* dark bands: text with an inline light-page color, and buttons, need light colors here */
+.band .split > div > h3{color:var(--cream)}
+.band .wrap > p,.band .split > div > p{color:#d4c8b2 !important}
+.band .btn.ghost{color:var(--cream);border-color:var(--cream)}
+.band .btn.ghost:hover{background:var(--cream);color:var(--bark)}
+/* light callout boxes inside a dark band keep dark text */
+.band .callout h2,.band .callout h3,.band .callout p,.band .callout li{color:var(--bark)}
