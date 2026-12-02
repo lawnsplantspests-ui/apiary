@@ -205,3 +205,4 @@ main:focus{outline:none}
 .band .btn.ghost:hover{background:var(--cream);color:var(--bark)}
 /* light callout boxes inside a dark band keep dark text */
 .band .callout h2,.band .callout h3,.band .callout p,.band .callout li{color:var(--bark)}
+.callbtn-text{margin-left:6px}
