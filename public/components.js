@@ -51,6 +51,11 @@
     document.querySelectorAll('a[data-nav]').forEach(function (a) {
       if (a.getAttribute('href') === currentFile) a.classList.add('active');
     });
+    // a page inside a dropdown also highlights its top menu item
+    document.querySelectorAll('.dd-menu a.active').forEach(function (a) {
+      var top = a.closest('.dd').querySelector('.dd-top');
+      if (top) top.classList.add('active');
+    });
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', markActive);
