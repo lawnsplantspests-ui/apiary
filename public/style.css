@@ -269,3 +269,7 @@ a.fc.card-link{transition:transform .16s,box-shadow .16s}
 a.fc.card-link:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(156,94,18,.1)}
 a.card-link:hover h3{color:var(--honey-deep)}
 a.card-link:focus-visible{outline:3px solid var(--honey-deep);outline-offset:3px}
+
+/* A card left alone on the last row of a 3-across grid sits in the middle column */
+.grid{container-type:inline-size}
+@container (min-width:846px) and (max-width:1133px){.grid > :last-child:nth-child(3n+1){grid-column:2}}
