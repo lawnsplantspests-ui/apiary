@@ -124,6 +124,7 @@ footer.site h4{color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:up
 .fgrid a.social-fb:hover{background:#1877F2;border-color:#1877F2}
 .fgrid a.social-ig:hover{background:linear-gradient(135deg,#feda75 0%,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5 100%);border-color:transparent}
 .fgrid a.social-tt:hover{background:#000;border-color:#25F4EE;box-shadow:2px 2px 0 #FE2C55}
+.fgrid a.social-yt:hover{background:#FF0000;border-color:#FF0000}
 
 @media(max-width:1200px){.navlinks{display:none}.menutoggle{display:block}
   .navlinks.open{display:flex;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--paper);padding:18px 24px;border-bottom:1px solid var(--line);gap:14px}
