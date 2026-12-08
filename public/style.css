@@ -261,3 +261,11 @@ section.soft .wrap > h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin-bottom:10px}
   .home-banner .trust-bar span{color:#FFFCF4;text-shadow:0 1px 2px rgba(0,0,0,.4)}
   .home-banner .trust-bar span::before{background:var(--gold)}
 }
+
+/* Whole card is the link (no "see more" text link) */
+a.card-link{color:inherit;text-decoration:none}
+a.card-link:hover{text-decoration:none;border-color:var(--amber)}
+a.fc.card-link{transition:transform .16s,box-shadow .16s}
+a.fc.card-link:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(156,94,18,.1)}
+a.card-link:hover h3{color:var(--honey-deep)}
+a.card-link:focus-visible{outline:3px solid var(--honey-deep);outline-offset:3px}
