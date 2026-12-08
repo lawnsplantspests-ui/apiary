@@ -212,6 +212,11 @@ main:focus{outline:none}
 .home-banner + .hero{padding-top:0}
 .home-banner + .hero .wrap{padding-top:56px}
 @media(max-width:700px){.home-banner + .hero .wrap{padding-top:30px}}
+.home-banner + .hero .wrap{text-align:center}
+.home-banner + .hero h1,.home-banner + .hero p.lead{margin-left:auto;margin-right:auto}
+.home-banner + .hero h1{max-width:20ch}
+.home-banner + .hero .cta-row{justify-content:center}
+.home-banner + .hero .stand{text-align:left}
 /* Photo at the top of a card, edge to edge */
 .card .card-thumb{display:block;width:calc(100% + 48px);max-width:none;margin:-26px -24px 18px;aspect-ratio:16/10;height:auto;object-fit:cover;border-radius:15px 15px 0 0}
 .fc .fc-thumb{display:block;width:calc(100% + 44px);max-width:none;margin:-22px -22px 16px;aspect-ratio:16/10;height:auto;object-fit:cover}
