@@ -206,3 +206,9 @@ main:focus{outline:none}
 /* light callout boxes inside a dark band keep dark text */
 .band .callout h2,.band .callout h3,.band .callout p,.band .callout li{color:var(--bark)}
 .callbtn-text{margin-left:6px}
+/* Home page hero: text beside the apiary photo on wide screens, photo under the buttons on phones */
+.hero .wrap.hero-split{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+.hero-photo{margin:0}
+@media(max-width:899px){.hero .wrap.hero-split{gap:0}.hero-split .hero-text{display:contents}.hero-split .hero-text>*{order:3}.hero-split .eyebrow{order:0}.hero-split h1{order:1}.hero-split .hero-photo{order:2;margin:22px 0 2px}.hero-split .stand{justify-self:start}}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px rgba(42,32,20,.18)}
+@media(min-width:900px){.hero .wrap.hero-split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px}.hero-split .hero-text .lead{max-width:none}}
