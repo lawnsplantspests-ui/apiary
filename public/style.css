@@ -16,7 +16,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,252,244,.93);ba
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:var(--maxw);margin:0 auto;padding:12px 24px}
 .brand{font-family:'Fraunces',serif;font-weight:600;font-size:1.2rem;color:var(--bark);line-height:1;flex:none;white-space:nowrap}
 .brand small{display:block;font-family:'Inter';font-weight:500;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--honey-deep);margin-top:3px}
-.navlinks{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 14px;align-items:center;font-size:.85rem;font-weight:500}
+.navlinks{display:flex;justify-content:flex-end;gap:20px;align-items:center;font-size:.92rem;font-weight:500}
 .navlinks a{white-space:nowrap}
 .navlinks a{color:var(--ink)}
 .navlinks a.active{color:var(--honey-deep);font-weight:700;box-shadow:inset 0 -2px 0 var(--gold)}
@@ -124,7 +124,7 @@ footer.site h4{color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:up
 .fgrid a.social-fb:hover{background:#1877F2;border-color:#1877F2}
 .fgrid a.social-ig:hover{background:linear-gradient(135deg,#feda75 0%,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5 100%);border-color:transparent}
 
-@media(max-width:1120px){.navlinks{display:none}.menutoggle{display:block}
+@media(max-width:1200px){.navlinks{display:none}.menutoggle{display:block}
   .navlinks.open{display:flex;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--paper);padding:18px 24px;border-bottom:1px solid var(--line);gap:14px}
   .split{grid-template-columns:1fr;gap:28px}.fgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.fgrid{grid-template-columns:1fr}}
@@ -146,7 +146,7 @@ footer.site h4{color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:up
 /* mobile sticky call bar — shown only where .navlinks collapses (<=860px),
    which hides the header .callbtn behind the hamburger */
 .callbar{display:none}
-@media(max-width:1120px){
+@media(max-width:1200px){
   .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;align-items:stretch;
     background:var(--bark);font-family:'Inter',system-ui,sans-serif;font-size:1rem;font-weight:700;
     box-shadow:0 -3px 14px rgba(0,0,0,.28);border-top:1px solid rgba(255,255,255,.18)}
