@@ -101,7 +101,7 @@ ol.steps li strong{color:var(--bark);font-weight:600}
 .band .faq summary::after{color:var(--gold)}
 .band .faq p{color:#d4c8b2}
 .band .faq a{color:var(--gold)}
-.band .sec-head p{color:#d4c8b2}.band .sec-head p a,.band .wrap > .checks a{color:var(--gold)}
+.band .sec-head p{color:#d4c8b2!important}.band .sec-head p a,.band .wrap > .checks a{color:var(--gold)}
 /* links on the dark bands: gold, so they stand out on dark brown (some have an inline honey-deep color) */
 .band .wrap > p a:not(.btn),.band .feat a,.band .split > div > p a:not(.btn){color:var(--gold) !important;text-decoration:underline;text-underline-offset:2px}
 /* light cards sitting on a dark band keep normal card text */
