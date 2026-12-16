@@ -101,6 +101,7 @@ ol.steps li strong{color:var(--bark);font-weight:600}
 .band .faq summary::after{color:var(--gold)}
 .band .faq p{color:#d4c8b2}
 .band .faq a{color:var(--gold)}
+.band .sec-head p{color:#d4c8b2}.band .sec-head p a,.band .wrap > .checks a{color:var(--gold)}
 /* links on the dark bands: gold, so they stand out on dark brown (some have an inline honey-deep color) */
 .band .wrap > p a:not(.btn),.band .feat a,.band .split > div > p a:not(.btn){color:var(--gold) !important;text-decoration:underline;text-underline-offset:2px}
 /* light cards sitting on a dark band keep normal card text */
@@ -161,7 +162,7 @@ footer.site h4{color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:up
 }
 /* What's free vs. paid — swarm / structural colony / yellow jackets */
 .freecheck{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
-.fc{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--line);border-radius:14px;padding:22px 22px 20px;display:flex;flex-direction:column}
+.fc{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--line);border-radius:14px;padding:22px 22px 20px;display:flex;flex-direction:column}
 .fc.free{border-top-color:#4f8a3c}.fc.paid{border-top-color:var(--amber)}.fc.pest{border-top-color:#a33a2a}
 .fc-tag{align-self:flex-start;font-family:'Inter',sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:12px;color:#fff}
 .fc.free .fc-tag{background:#437f33}.fc.paid .fc-tag{background:var(--honey-deep)}.fc.pest .fc-tag{background:#a33a2a}
